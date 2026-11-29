@@ -1,28 +1,19 @@
-# class Node:
-#     def __init__(self, x: int, next: 'Node' = None, random: 'Node' = None):
-#         self.val = int(x)
-#         self.next = next
-#         self.random = random
-
 class Solution:
     def copyRandomList(self, head: 'Optional[Node]') -> 'Optional[Node]':
-        if not head:
-            return None
+        # Seed the map to handle None pointers automatically
+        memo = {None: None}
 
-        # Step 1: Create a mapping from original nodes to their copies
-        old_to_new = {}
-        curr = head
-        while curr:
-            old_to_new[curr] = Node(curr.val)
-            curr = curr.next
+        def clone(node):
+            if node in memo:
+                return memo[node]
+            
+            # Create a new node and store it in the map *before* recursion
+            new_node = Node(node.val)
+            memo[node] = new_node
+            
+            new_node.next = clone(node.next)
+            new_node.random = clone(node.random)
+            
+            return new_node
 
-        # Step 2: Connect the next and random pointers for the copies
-        curr = head
-        while curr:
-            if curr.next:
-                old_to_new[curr].next = old_to_new[curr.next]
-            if curr.random:
-                old_to_new[curr].random = old_to_new[curr.random]
-            curr = curr.next
-
-        return old_to_new[head]
+        return clone(head)
