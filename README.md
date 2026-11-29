@@ -265,6 +265,7 @@ Solving problems daily. Tracking streaks, revisiting weak patterns, and progress
 | [0073-set-matrix-zeroes](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0133-clone-graph) |
+| [0138-copy-list-with-random-pointer](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0138-copy-list-with-random-pointer) |
 | [0169-majority-element](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0202-happy-number) |
 | [0229-majority-element-ii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0229-majority-element-ii) |
@@ -407,6 +408,7 @@ Solving problems daily. Tracking streaks, revisiting weak patterns, and progress
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0138-copy-list-with-random-pointer](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0138-copy-list-with-random-pointer) |
 | [0143-reorder-list](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0143-reorder-list) |
 | [0705-design-hashset](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0705-design-hashset) |
 ## Recursion
