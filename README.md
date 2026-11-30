@@ -214,6 +214,7 @@ Solving problems daily. Tracking streaks, revisiting weak patterns, and progress
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1352-product-of-the-last-k-numbers](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1357-apply-discount-every-n-orders) |
 | [1406-stone-game-iii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1406-stone-game-iii) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -276,6 +277,7 @@ Solving problems daily. Tracking streaks, revisiting weak patterns, and progress
 | [0560-subarray-sum-equals-k](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0645-set-mismatch) |
 | [0705-design-hashset](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0705-design-hashset) |
+| [1357-apply-discount-every-n-orders](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1357-apply-discount-every-n-orders) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Prefix Sum
@@ -465,6 +467,7 @@ Solving problems daily. Tracking streaks, revisiting weak patterns, and progress
 | [0295-find-median-from-data-stream](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0295-find-median-from-data-stream) |
 | [0705-design-hashset](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0705-design-hashset) |
 | [1352-product-of-the-last-k-numbers](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1357-apply-discount-every-n-orders) |
 ## Hash Function
 |  |
 | ------- |
