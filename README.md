@@ -254,6 +254,7 @@ Solving problems daily. Tracking streaks, revisiting weak patterns, and progress
 | [0875-koko-eating-bananas](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1201-ugly-number-iii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1201-ugly-number-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1539-kth-missing-positive-number) |
@@ -357,6 +358,7 @@ Solving problems daily. Tracking streaks, revisiting weak patterns, and progress
 | [0564-find-the-closest-palindrome](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0564-find-the-closest-palindrome) |
 | [0836-rectangle-overlap](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0836-rectangle-overlap) |
 | [1140-stone-game-ii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1140-stone-game-ii) |
+| [1201-ugly-number-iii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1201-ugly-number-iii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1352-product-of-the-last-k-numbers](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1352-product-of-the-last-k-numbers) |
 | [1406-stone-game-iii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1406-stone-game-iii) |
@@ -492,6 +494,7 @@ Solving problems daily. Tracking streaks, revisiting weak patterns, and progress
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0204-count-primes) |
+| [1201-ugly-number-iii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Primality Test
 |  |
@@ -593,4 +596,24 @@ Solving problems daily. Tracking streaks, revisiting weak patterns, and progress
 |  |
 | ------- |
 | [1240-tiling-a-rectangle-with-the-fewest-squares](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1240-tiling-a-rectangle-with-the-fewest-squares) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
