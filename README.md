@@ -149,6 +149,7 @@ Solving problems daily. Tracking streaks, revisiting weak patterns, and progress
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
@@ -339,6 +340,7 @@ Solving problems daily. Tracking streaks, revisiting weak patterns, and progress
 | [0042-trapping-rain-water](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0143-reorder-list) |
 | [0227-basic-calculator-ii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0227-basic-calculator-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -491,6 +493,7 @@ Solving problems daily. Tracking streaks, revisiting weak patterns, and progress
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Enumeration
 |  |
 | ------- |
