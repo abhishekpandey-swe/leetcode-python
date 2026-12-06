@@ -230,6 +230,7 @@ Solving problems daily. Tracking streaks, revisiting weak patterns, and progress
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [1937-maximum-number-of-points-with-cost](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1937-maximum-number-of-points-with-cost) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2097-valid-arrangement-of-pairs) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -585,6 +586,7 @@ Solving problems daily. Tracking streaks, revisiting weak patterns, and progress
 | ------- |
 | [0133-clone-graph](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0133-clone-graph) |
 | [1202-smallest-string-with-swaps](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1202-smallest-string-with-swaps) |
+| [2097-valid-arrangement-of-pairs](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
 |  |
@@ -595,6 +597,7 @@ Solving problems daily. Tracking streaks, revisiting weak patterns, and progress
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0133-clone-graph) |
+| [2097-valid-arrangement-of-pairs](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2097-valid-arrangement-of-pairs) |
 ## Data Stream
 |  |
 | ------- |
@@ -628,4 +631,16 @@ Solving problems daily. Tracking streaks, revisiting weak patterns, and progress
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1201-ugly-number-iii) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
