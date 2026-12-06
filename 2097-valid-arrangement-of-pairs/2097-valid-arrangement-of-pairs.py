@@ -14,11 +14,14 @@ class Solution:
                 break
 
         ans = []
-        def dfs(u: int):
-            while graph.get(u):
-                v = graph[u].pop()   # O(1) if using list as stack, but O(n) if pop(0)
-                dfs(v)
-                ans.append([u, v])
-
-        dfs(start)
+        stack = [start]
+        while stack:
+            u = stack[-1]
+            if graph.get(u):
+                v = graph[u].pop()   # O(1) edge removal
+                stack.append(v)
+            else:
+                stack.pop()
+                if stack:
+                    ans.append([stack[-1], u])
         return ans[::-1]
