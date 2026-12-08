@@ -28,4 +28,4 @@ class Solution:
                 best_diff = diff
                 best_idx = i
 
-        return 
+        return best_idx
