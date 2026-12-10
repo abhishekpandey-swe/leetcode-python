@@ -6,8 +6,7 @@ class Solution:
         for old, new in operations:
             pos = index_map[old]
             nums[pos] = new
-            # Update map: add new, remove old
+            # No need to delete 'old' — it will never be queried again
             index_map[new] = pos
-            del index_map[old]
         
         return nums
