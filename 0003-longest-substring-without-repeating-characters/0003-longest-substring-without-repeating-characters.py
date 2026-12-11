@@ -12,3 +12,4 @@ class Solution:
             best = max(best, right - left + 1)
 
         return best
+        
