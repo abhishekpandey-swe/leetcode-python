@@ -23,7 +23,7 @@ The goal isn't a high problem count. The goal is **mastery of patterns**.
 
 <div align="center">
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/abhiit_06?theme=dark&font=Roboto&ext=heatmap)](https://leetcode.com/u/abhi_sde/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/abhi_sde?theme=dark&font=Roboto&ext=heatmap)](https://leetcode.com/u/abhi_sde/)
 
 </div>
 
