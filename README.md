@@ -87,5 +87,13 @@ Planned next, in priority order:
 ---
 
 <!---LeetCode Topics Start-->
-<!-- Keep your existing LeetHub-generated index here. Do not edit between these markers. -->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0035-search-insert-position) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
