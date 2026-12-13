@@ -96,4 +96,8 @@ Planned next, in priority order:
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0035-search-insert-position) |
+## String
+|  |
+| ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1844-replace-all-digits-with-characters) |
 <!---LeetCode Topics End-->
