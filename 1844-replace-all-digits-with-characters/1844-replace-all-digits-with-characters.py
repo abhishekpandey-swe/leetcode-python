@@ -1,10 +1,7 @@
 class Solution:
     def replaceDigits(self, s: str) -> str:
-        res = []
-        for i in range(len(s)):
-            if s[i].isalpha():
-                res.append(s[i])
-            else:
-                # Convert digit character to number, add to previous character's ASCII code
-                res.append(chr(ord(s[i - 1]) + int(s[i])))
-        return "".join(res)
+        s_list = list(s)  # Python strings are immutable, convert to list for modification
+        for i in range(1, len(s_list), 2):
+            s_list[i] = chr(ord(s_list[i - 1]) + int(s_list[i]))
+        return "".join(s_list)
+        
