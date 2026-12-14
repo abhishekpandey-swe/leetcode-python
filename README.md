@@ -92,6 +92,7 @@ Planned next, in priority order:
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0035-search-insert-position) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Binary Search
 |  |
 | ------- |
@@ -100,4 +101,12 @@ Planned next, in priority order:
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1844-replace-all-digits-with-characters) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
