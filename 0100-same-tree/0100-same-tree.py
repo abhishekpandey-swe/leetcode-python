@@ -1,24 +1,14 @@
-from collections import deque
-
 class Solution:
     def isSameTree(self, p: Optional[TreeNode], q: Optional[TreeNode]) -> bool:
-        queue = deque([(p, q)])
+        # Both null
+        if not p and not q:
+            return True
+        # Only one is null
+        if not p or not q:
+            return False
+        # Values differ
+        if p.val != q.val:
+            return False
         
-        while queue:
-            node1, node2 = queue.popleft()
-            
-            # Both null, match
-            if not node1 and not node2:
-                continue
-            # Only one is null, structure mismatch
-            if not node1 or not node2:
-                return False
-            # Values differ
-            if node1.val != node2.val:
-                return False
-            
-            # Enqueue children for comparison
-            queue.append((node1.left, node2.left))
-            queue.append((node1.right, node2.right))
-        
-        return True
+        # Recursively compare left and right subtrees
+        return self.isSameTree(p.left, q.left) and self.isSameTree(p.right, q.right)
