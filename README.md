@@ -109,4 +109,20 @@ Planned next, in priority order:
 |  |
 | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0100-same-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0100-same-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0100-same-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
