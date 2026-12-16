@@ -15,17 +15,17 @@ class Solution:
             if nums[i] <= nums[i + 1]:
                 right[i] = right[i + 1] + 1
         
-        ans = max(left)  # Case of no replacement
+        ans = max(left)
         
         for i in range(n):
-            # Replace nums[i] as a bridge
-            if i > 0 and i + 1 < n and nums[i - 1] <= nums[i + 1]:
-                ans = max(ans, left[i - 1] + right[i + 1] + 1)
+            a = left[i - 1] if i > 0 else 0
+            b = right[i + 1] if i + 1 < n else 0
+            
+            if i > 0 and i + 1 < n and nums[i - 1] > nums[i + 1]:
+                # Cannot bridge, can only attach to one side
+                ans = max(ans, a + 1, b + 1)
             else:
-                # Cannot connect both sides, can only attach to one side
-                if i > 0:
-                    ans = max(ans, left[i - 1] + 1)
-                if i + 1 < n:
-                    ans = max(ans, right[i + 1] + 1)
+                # Can bridge (or is at boundary)
+                ans = max(ans, a + b + 1)
         
         return ans
