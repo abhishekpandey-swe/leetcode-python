@@ -93,6 +93,7 @@ Planned next, in priority order:
 | ------- |
 | [0035-search-insert-position](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0035-search-insert-position) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Binary Search
 |  |
 | ------- |
@@ -105,6 +106,7 @@ Planned next, in priority order:
 |  |
 | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Matrix
 |  |
 | ------- |
