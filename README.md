@@ -94,6 +94,7 @@ Planned next, in priority order:
 | [0035-search-insert-position](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0035-search-insert-position) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2104-sum-of-subarray-ranges](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Binary Search
@@ -139,4 +140,12 @@ Planned next, in priority order:
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
