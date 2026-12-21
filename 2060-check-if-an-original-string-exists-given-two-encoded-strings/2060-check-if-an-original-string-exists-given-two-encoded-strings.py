@@ -9,8 +9,8 @@ class Solution:
             if i == n and j == m:
                 return diff == 0
 
-            # s1 current position is a digit: try all split methods
-            if i < n and s1[i].isdigit():
+            # diff >= 0: prioritize consuming s1's digit (s1 is ahead or balanced)
+            if diff >= 0 and i < n and s1[i].isdigit():
                 k = i
                 val = 0
                 while k < n and s1[k].isdigit():
@@ -19,8 +19,8 @@ class Solution:
                     if dfs(k, j, diff - val):
                         return True
 
-            # s2 current position is a digit
-            elif j < m and s2[j].isdigit():
+            # diff <= 0: prioritize consuming s2's digit (s2 is ahead or balanced)
+            elif diff <= 0 and j < m and s2[j].isdigit():
                 k = j
                 val = 0
                 while k < m and s2[k].isdigit():
@@ -29,17 +29,17 @@ class Solution:
                     if dfs(i, k, diff + val):
                         return True
 
-            # diff == 0: both sides must be letters and equal
+            # diff == 0: letters must match
             elif diff == 0:
                 if i < n and j < m and s1[i] == s2[j]:
                     return dfs(i + 1, j + 1, 0)
 
-            # diff > 0: s1 has excess, consume with s1's letter
+            # diff > 0: consume s1's letter
             elif diff > 0:
                 if i < n and s1[i].isalpha():
                     return dfs(i + 1, j, diff - 1)
 
-            # diff < 0: s2 has excess, consume with s2's letter
+            # diff < 0: consume s2's letter
             elif diff < 0:
                 if j < m and s2[j].isalpha():
                     return dfs(i, j + 1, diff + 1)
