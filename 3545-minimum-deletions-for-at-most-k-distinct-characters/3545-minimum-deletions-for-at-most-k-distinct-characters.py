@@ -1,10 +1,9 @@
-from collections import Counter
-
 class Solution:
     def minDeletion(self, s: str, k: int) -> int:
-        freq = sorted(Counter(s).values())
+        cnt = [0] * 26
+        for ch in s:
+            cnt[ord(ch) - ord('a')] += 1
 
-        drop = len(freq) - k
-        if drop <= 0:
-            return 0
-        return sum(freq[:drop])
+        cnt.sort()
+        # Keep the k most frequent types; delete the rest
+        return sum(cnt[:26 - k])
