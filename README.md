@@ -129,10 +129,12 @@ Planned next, in priority order:
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0100-same-tree) |
+| [0672-bulb-switcher-ii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0100-same-tree) |
+| [0672-bulb-switcher-ii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
 | ------- |
@@ -174,8 +176,13 @@ Planned next, in priority order:
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0672-bulb-switcher-ii) |
 ## Brainteaser
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
