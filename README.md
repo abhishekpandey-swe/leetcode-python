@@ -97,6 +97,7 @@ Planned next, in priority order:
 | [2104-sum-of-subarray-ranges](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -160,6 +161,7 @@ Planned next, in priority order:
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -168,6 +170,7 @@ Planned next, in priority order:
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -185,4 +188,8 @@ Planned next, in priority order:
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0672-bulb-switcher-ii) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
