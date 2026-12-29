@@ -92,6 +92,7 @@ Planned next, in priority order:
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0035-search-insert-position) |
+| [0645-set-mismatch](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0645-set-mismatch) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2104-sum-of-subarray-ranges](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2104-sum-of-subarray-ranges) |
@@ -162,6 +163,7 @@ Planned next, in priority order:
 ## Hash Table
 |  |
 | ------- |
+| [0645-set-mismatch](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0645-set-mismatch) |
 | [2262-total-appeal-of-a-string](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3842-toggle-light-bulbs) |
@@ -172,6 +174,7 @@ Planned next, in priority order:
 ## Sorting
 |  |
 | ------- |
+| [0645-set-mismatch](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0645-set-mismatch) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3842-toggle-light-bulbs) |
 ## Counting
@@ -191,6 +194,7 @@ Planned next, in priority order:
 ## Bit Manipulation
 |  |
 | ------- |
+| [0645-set-mismatch](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0645-set-mismatch) |
 | [0672-bulb-switcher-ii](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0672-bulb-switcher-ii) |
 ## Simulation
 |  |
