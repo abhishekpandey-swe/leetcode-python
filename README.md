@@ -94,6 +94,7 @@ Planned next, in priority order:
 | [0035-search-insert-position](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0035-search-insert-position) |
 | [0645-set-mismatch](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0645-set-mismatch) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2104-sum-of-subarray-ranges](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -109,6 +110,7 @@ Planned next, in priority order:
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -164,6 +166,7 @@ Planned next, in priority order:
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0645-set-mismatch) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3842-toggle-light-bulbs) |
@@ -180,6 +183,7 @@ Planned next, in priority order:
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
