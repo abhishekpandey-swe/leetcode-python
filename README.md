@@ -205,4 +205,8 @@ Planned next, in priority order:
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/3894-traffic-signal-color) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
