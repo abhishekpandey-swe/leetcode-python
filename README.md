@@ -105,6 +105,7 @@ Planned next, in priority order:
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0278-first-bad-version) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## String
 |  |
@@ -209,4 +210,8 @@ Planned next, in priority order:
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/abhishekpandey-swe/leetcode-python/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
